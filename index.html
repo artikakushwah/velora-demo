@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>VELORA | Contemporary streetwear</title>
+<meta name="description" content="Velora is contemporary streetwear: strong silhouettes and soft layers for the city.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar">Complimentary shipping on orders over $150</div>
+
+<header class="header">
+  <div class="wrap header__in">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <a class="logo" href="index.html">VELORA</a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html" class="is-active">Home</a>
+      <a href="shop.html?cat=men">Men</a>
+      <a href="shop.html?cat=women">Women</a>
+      <a href="shop.html?new=1">New Arrivals</a>
+      <a href="shop.html">Collections</a>
+    </nav>
+    <div class="header__icons">
+      <button class="icon-btn" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
+      <a class="icon-btn" href="account.html" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg></a>
+      <button class="icon-btn hide-sm" aria-label="Wishlist"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></button>
+      <a class="icon-btn cart-btn" href="cart.html" aria-label="Bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8zM9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="cart-count" id="cartCount" hidden>0</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero__img"><img src="images/hero.jpg" alt="" onerror="this.remove()"></div>
+    <div class="wrap hero__body">
+      <p class="eyebrow"><span class="line"></span>The city in motion / Collection 01</p>
+      <h1>DEFINE YOUR <em>OWN STYLE.</em></h1>
+      <p class="hero__sub">Fashion that speaks before you do.</p>
+      <div class="btns">
+        <a class="btn btn--solid" href="shop.html">Explore collection <span aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost" href="#lookbook">Discover Velora</a>
+      </div>
+    </div>
+  </section>
+  <div class="hero__bar"><div class="wrap">
+    <span><b>01</b> / The city in motion</span>
+    <a href="#categories">Scroll to explore ↓</a>
+  </div></div>
+
+  <section class="section" id="categories">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">01 / The wardrobe</p><h2>Shop by category</h2></div>
+        <p class="sec-note">Three perspectives. One point of view.</p>
+      </div>
+      <div class="cats">
+        <a class="cat" href="shop.html?cat=men"><img src="images/men.jpg" alt="" onerror="this.remove()"><span class="tag">01 / Men</span><div class="cat__txt"><div><h3>Men's Collection</h3><small>Shop collection</small></div><span class="circ">→</span></div></a>
+        <a class="cat cat--w" href="shop.html?cat=women"><img src="images/women.jpg" alt="" onerror="this.remove()"><span class="tag">02 / Women</span><div class="cat__txt"><div><h3>Women's Collection</h3><small>Shop collection</small></div><span class="circ">→</span></div></a>
+        <a class="cat cat--u" href="shop.html?cat=unisex"><img src="images/unisex.jpg" alt="" onerror="this.remove()"><span class="tag">03 / Unisex</span><div class="cat__txt"><div><h3>Unisex Collection</h3><small>Shop collection</small></div><span class="circ">→</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--line" id="arrivals">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">02 / Fresh in</p><h2>New arrivals</h2></div>
+        <a class="link" href="shop.html?new=1">View all arrivals →</a>
+      </div>
+      <div class="products" id="products" data-featured></div>
+    </div>
+  </section>
+
+  <section class="look" id="lookbook">
+    <div class="look__img"><img src="images/lookbook.jpg" alt="" onerror="this.remove()"><span class="tag tag--b">Velora Studio / Look 03</span></div>
+    <div class="look__txt">
+      <p class="eyebrow">03 / The collection</p>
+      <h2>The City <em>in Motion.</em></h2>
+      <p>Strong silhouettes and soft layers for the hours between work and whatever comes next.</p>
+      <a class="btn btn--ghost" href="#">Explore the lookbook <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="news">
+    <div class="wrap news__in">
+      <div><p class="eyebrow">04 / Velora notes</p><h2>Stay in the loop.</h2><p>First access to new drops, lookbooks, and studio news.</p></div>
+      <form class="news__form" id="newsForm" novalidate>
+        <label for="email">Email address</label>
+        <div class="news__row">
+          <input id="email" type="email" placeholder="Enter your email" autocomplete="email" required>
+          <button class="btn btn--solid" type="submit">Subscribe <span aria-hidden="true">→</span></button>
+        </div>
+        <p class="news__msg" id="newsMsg" role="status">Unsubscribe at any time.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div><a class="logo" href="index.html">VELORA</a><p class="peach small">Define your own style.</p><p class="muted">Contemporary streetwear for wherever you're headed.</p></div>
+    <div><h4>Shop</h4><a href="shop.html?cat=men">Men</a><a href="shop.html?cat=women">Women</a><a href="shop.html?cat=unisex">Unisex</a><a href="shop.html?new=1">New Arrivals</a></div>
+    <div><h4>Client care</h4><a href="#">Shipping &amp; Returns</a><a href="#">Size Guide</a><a href="#">Contact</a></div>
+    <div><h4>Follow Velora</h4><a href="#">Instagram</a><a href="#">Pinterest</a><a href="#">TikTok</a></div>
+  </div>
+  <p class="mark" aria-hidden="true">VELORA</p>
+  <div class="wrap footer__bar"><span>© Velora 2026</span><span><a href="#">Privacy</a> &nbsp; <a href="#">Terms</a></span><span>United States / USD $</span></div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
